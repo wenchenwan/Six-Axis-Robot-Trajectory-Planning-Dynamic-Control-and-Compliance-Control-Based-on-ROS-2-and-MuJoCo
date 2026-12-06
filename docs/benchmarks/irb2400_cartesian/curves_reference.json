@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "units": "SI",
+  "source_file": "G:/Data/Desktop/07-project/arm-trajectory-toolbox/web/path-tracking/cartesian.js",
+  "source_sha256": "5750ff357f30451c17997e0934079281ee354d9f9ef58a4af0e641d2b4732a23",
+  "source_lines": {
+    "formula_functions": "92-118",
+    "seed_frame": "277-306",
+    "inverse_arc_length": "50-76",
+    "constant_orientation_seed": "41-44",
+    "reference_clock": "407-471"
+  },
+  "notice": "These are the existing seed42 Cartesian geometries originally executed on IRB1600. Reuse geometry with the actual IRB2400 kinematics and independently verify IK/limits; do not reuse IRB1600 joint trajectories.",
+  "original_orientation": "Fixed orientation from IRB1600 FK at q=[0,0.10,-0.15,0.12,0.85,-0.05]. For IRB2400 choose and record its own fixed orientation/IK seed.",
+  "original_arc_parameterization": "4096-chord cumulative length table; cubic interpolation of inverse scalar parameter; XYZ evaluated from analytic curve. Raw u is not equal arc fraction.",
+  "original_irb1600_planning_limits": {
+    "velocity": [
+      1.099557,
+      1.099557,
+      1.22171,
+      2.443455,
+      2.443455,
+      2.809975
+    ],
+    "acceleration": [
+      0.9,
+      0.9,
+      1.1,
+      1.8,
+      1.8,
+      2.2
+    ],
+    "jerk": [
+      5,
+      5,
+      7,
+      10,
+      10,
+      13
+    ],
+    "tcp_limits": null,
+    "note": "Velocity is 35% of pinned snapshot; acceleration and jerk are engineering simulation settings, not IRB2400 or manufacturer ratings. .105m/s is sender feed, not a TCP hard bound."
+  },
+  "curves": [
+    {
+      "id": "abb-cart-trefoil",
+      "seed": 42,
+      "closed": true,
+      "source_robot_id": "abb_irb1600_8_145",
+      "frame": {
+        "origin_m": [
+          0.8760662251152098,
+          -0.0093076993804425,
+          1.0981972634792327
+        ],
+        "basis_u": [
+          0.18562457473629276,
+          0.982620739275317,
+          0
+        ],
+        "basis_v": [
+          0.3848614988364416,
+          -0.07270328133576087,
+          0.9201064392755769
+        ],
+        "basis_normal": [
+          0.904115669572947,
+          -0.17079436650265353,
+          -0.39166840618515447
+        ],
+        "azimuth_rad": 0.18670744558330632,
+        "tilt_rad": 0.40244416962377727
+      },
+      "parameters": {
+        "major": 0.12084570304839871,
+        "minor": 0.036185823954641816,
+        "height": 0.04887219119328074,
+        "phase": 2.2963449403955085
+      },
+      "parameter_units": "All length-valued parameters are metres; angles are radians; turns is dimensionless.",
+      "raw_parameter": "u in [0,1], before inverse arc-length lookup",
+      "formula": "t=phase+2*pi*u; r=major+minor*cos(3*t); local=[r*cos(2*t), r*sin(2*t), height*sin(3*t)]",
+      "world_formula": "xyz=origin_m+local[0]*basis_u+local[1]*basis_v+local[2]*basis_normal",
+      "original_path_length_m": 1.7284063894208268,
+      "formula_reproduction_max_position_error_m": 2.0163546961906444e-15,
+      "original_reference_feed_mps": 0.105,
+      "original_controller_period_s": 0.004,
+      "original_packet_interval_s": 0.08
+    },
+    {
+      "id": "abb-cart-conical",
+      "seed": 42,
+      "closed": false,
+      "source_robot_id": "abb_irb1600_8_145",
+      "frame": {
+        "origin_m": [
+          0.8710662251152098,
+          -0.0093076993804425,
+          1.1281972634792328
+        ],
+        "basis_u": [
+          0.18562457473629276,
+          0.982620739275317,
+          0
+        ],
+        "basis_v": [
+          0.9824908568702978,
+          -0.18560003895637914,
+          0.0162585886736398
+        ],
+        "basis_normal": [
+          0.015976026422065238,
+          -0.003017993608356694,
+          -0.999867820411449
+        ],
+        "azimuth_rad": 0.18670744558330632,
+        "tilt_rad": 1.5545370217321928
+      },
+      "parameters": {
+        "turns": 3.46595552531071,
+        "phase": -1.4248505341039612,
+        "start_radius": 0.0419979572314769,
+        "end_radius": 0.11411664507631213,
+        "climb": 0.2332248775428161
+      },
+      "parameter_units": "All length-valued parameters are metres; angles are radians; turns is dimensionless.",
+      "raw_parameter": "u in [0,1], before inverse arc-length lookup",
+      "formula": "t=2*pi*u; angle=turns*t+phase; r=start_radius+(end_radius-start_radius)*u; h=climb*(u-0.5+0.24*sin(t)/(2*pi)); local=[r*cos(angle),r*sin(angle),-h]",
+      "world_formula": "xyz=origin_m+local[0]*basis_u+local[1]*basis_v+local[2]*basis_normal",
+      "original_path_length_m": 1.7195424826395647,
+      "formula_reproduction_max_position_error_m": 2.7035697373913694e-15,
+      "original_reference_feed_mps": 0.105,
+      "original_controller_period_s": 0.004,
+      "original_packet_interval_s": 0.08
+    },
+    {
+      "id": "abb-cart-lissajous",
+      "seed": 42,
+      "closed": true,
+      "source_robot_id": "abb_irb1600_8_145",
+      "frame": {
+        "origin_m": [
+          0.8960662251152098,
+          -0.0093076993804425,
+          1.1281972634792328
+        ],
+        "basis_u": [
+          0.18562457473629276,
+          0.982620739275317,
+          0
+        ],
+        "basis_v": [
+          -0.511554278094779,
+          0.09663651654238993,
+          0.8537995105605776
+        ],
+        "basis_normal": [
+          0.8389611062599386,
+          -0.1584861710578621,
+          0.5206019552081208
+        ],
+        "azimuth_rad": 0.18670744558330632,
+        "tilt_rad": -0.5475558303762227
+      },
+      "parameters": {
+        "a": 0.10553185084369034,
+        "b": 0.07209841991495342,
+        "c": 0.05449693584721536,
+        "phase": 2.2963449403955085,
+        "y_phase": 0.1839097521221265,
+        "z_phase": 0.5174794082413428
+      },
+      "parameter_units": "All length-valued parameters are metres; angles are radians; turns is dimensionless.",
+      "raw_parameter": "u in [0,1], before inverse arc-length lookup",
+      "formula": "t=phase+2*pi*u; local=[a*sin(2*t),b*sin(3*t+y_phase),c*sin(5*t+z_phase)]",
+      "world_formula": "xyz=origin_m+local[0]*basis_u+local[1]*basis_v+local[2]*basis_normal",
+      "original_path_length_m": 1.7677742205377014,
+      "formula_reproduction_max_position_error_m": 3.778430030019572e-15,
+      "original_reference_feed_mps": 0.105,
+      "original_controller_period_s": 0.004,
+      "original_packet_interval_s": 0.08
+    }
+  ]
+}

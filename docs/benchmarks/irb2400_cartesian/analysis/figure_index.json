@@ -1,0 +1,62 @@
+[
+  {
+    "page": 1,
+    "figure": "paths_3d",
+    "png": "analysis/paths_3d.png"
+  },
+  {
+    "page": 2,
+    "figure": "joint_utilization",
+    "png": "analysis/joint_utilization.png"
+  },
+  {
+    "page": 3,
+    "figure": "computation_times",
+    "png": "analysis/computation_times.png"
+  },
+  {
+    "page": 4,
+    "figure": "trefoil_project_joint_vaj",
+    "png": "analysis/trefoil_project_joint_vaj.png"
+  },
+  {
+    "page": 5,
+    "figure": "trefoil_toppra_joint_vaj",
+    "png": "analysis/trefoil_toppra_joint_vaj.png"
+  },
+  {
+    "page": 6,
+    "figure": "trefoil_tcp_vaj",
+    "png": "analysis/trefoil_tcp_vaj.png"
+  },
+  {
+    "page": 7,
+    "figure": "conical_project_joint_vaj",
+    "png": "analysis/conical_project_joint_vaj.png"
+  },
+  {
+    "page": 8,
+    "figure": "conical_toppra_joint_vaj",
+    "png": "analysis/conical_toppra_joint_vaj.png"
+  },
+  {
+    "page": 9,
+    "figure": "conical_tcp_vaj",
+    "png": "analysis/conical_tcp_vaj.png"
+  },
+  {
+    "page": 10,
+    "figure": "lissajous_project_joint_vaj",
+    "png": "analysis/lissajous_project_joint_vaj.png"
+  },
+  {
+    "page": 11,
+    "figure": "lissajous_toppra_joint_vaj",
+    "png": "analysis/lissajous_toppra_joint_vaj.png"
+  },
+  {
+    "page": 12,
+    "figure": "lissajous_tcp_vaj",
+    "png": "analysis/lissajous_tcp_vaj.png"
+  }
+]

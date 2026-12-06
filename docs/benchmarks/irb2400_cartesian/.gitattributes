@@ -1,0 +1,8 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+model/*.urdf text eol=lf
+model/*.xacro -text
+model/irb2400_12_155.xacro whitespace=cr-at-eol
+model/package.xml -text
+model/LICENSE -text

@@ -1,0 +1,92 @@
+[
+  {
+    "file": "results/trefoil/project_native_samples.csv.gz",
+    "uncompressed_sha256": "e59070d56d59eb6bfc64811e75248a3f1500179a43811fa3548c26c0469ede59",
+    "uncompressed_bytes": 3086424,
+    "compressed_bytes": 1360237
+  },
+  {
+    "file": "results/trefoil/project_timing_knots.csv.gz",
+    "uncompressed_sha256": "8738c2721ba1de58c8eebef9d7f219bbff6d7c6406ec27994fa17b15c8b91051",
+    "uncompressed_bytes": 60804,
+    "compressed_bytes": 27217
+  },
+  {
+    "file": "results/trefoil/project_trajectory.csv.gz",
+    "uncompressed_sha256": "bfac6e2c92931a2e47306db98b609edeb74be96b0b85debcc801399d8dd35a30",
+    "uncompressed_bytes": 6249275,
+    "compressed_bytes": 2802407
+  },
+  {
+    "file": "results/trefoil/toppra_timing_knots.csv.gz",
+    "uncompressed_sha256": "f4e704e343bedb394fe68d793fd9ed6d7b49c7015bc79f921cbf0f5920250902",
+    "uncompressed_bytes": 282349,
+    "compressed_bytes": 121402
+  },
+  {
+    "file": "results/trefoil/toppra_trajectory.csv.gz",
+    "uncompressed_sha256": "9befb5325781fc301262ef0331459589c6a5618b8e911caf2bb6bb9935ebf747",
+    "uncompressed_bytes": 5920620,
+    "compressed_bytes": 2654007
+  },
+  {
+    "file": "results/conical/project_native_samples.csv.gz",
+    "uncompressed_sha256": "b3b7e0ed4715c2bfb5e6761242ef3806ad0bc97fee5c7f0c96b1d60925faf0d0",
+    "uncompressed_bytes": 3263112,
+    "compressed_bytes": 1436340
+  },
+  {
+    "file": "results/conical/project_timing_knots.csv.gz",
+    "uncompressed_sha256": "2278f31ecd7d8972e28197e5e6efb0dcebfd459ddb13bfeb7f92408c4c8b4fda",
+    "uncompressed_bytes": 58238,
+    "compressed_bytes": 25919
+  },
+  {
+    "file": "results/conical/project_trajectory.csv.gz",
+    "uncompressed_sha256": "90b0532d999b981f36c1c42fc3f743a9f7fdf21f188d004e010268be59951861",
+    "uncompressed_bytes": 6623810,
+    "compressed_bytes": 2955210
+  },
+  {
+    "file": "results/conical/toppra_timing_knots.csv.gz",
+    "uncompressed_sha256": "b76b7e5639656aab71357b240d2a263d4494ebc4ceae833af321e336a679bb32",
+    "uncompressed_bytes": 282842,
+    "compressed_bytes": 121218
+  },
+  {
+    "file": "results/conical/toppra_trajectory.csv.gz",
+    "uncompressed_sha256": "ea579003f34d6416328ff454f581b959b68ec6cd2cb12dc1ca71ea2128c5e73e",
+    "uncompressed_bytes": 6305104,
+    "compressed_bytes": 2809170
+  },
+  {
+    "file": "results/lissajous/project_native_samples.csv.gz",
+    "uncompressed_sha256": "9bda20ec318eff8504ee2f061f97153f8690aeeaeb29a7eb9f500303140f64ef",
+    "uncompressed_bytes": 3869116,
+    "compressed_bytes": 1696099
+  },
+  {
+    "file": "results/lissajous/project_timing_knots.csv.gz",
+    "uncompressed_sha256": "ae6836a1b3f5061b4db55540bea7fea22321b9184e187f6e8727b5b3ac09b64c",
+    "uncompressed_bytes": 55427,
+    "compressed_bytes": 24840
+  },
+  {
+    "file": "results/lissajous/project_trajectory.csv.gz",
+    "uncompressed_sha256": "926d0db67467780d886927966e53a97d8753c4e3bd0a45f6dee3b29d8f5d3137",
+    "uncompressed_bytes": 7836054,
+    "compressed_bytes": 3505096
+  },
+  {
+    "file": "results/lissajous/toppra_timing_knots.csv.gz",
+    "uncompressed_sha256": "af306e5500ae0beabfb337c6e076021d285a31a729dd72ce45c8a20e8bc6c9cd",
+    "uncompressed_bytes": 282122,
+    "compressed_bytes": 121501
+  },
+  {
+    "file": "results/lissajous/toppra_trajectory.csv.gz",
+    "uncompressed_sha256": "bdabe13c166cc6b1e5ca5f1b5cb2da97c5bce893326bd33093ecda542403b0c0",
+    "uncompressed_bytes": 7421920,
+    "compressed_bytes": 3317362
+  }
+]

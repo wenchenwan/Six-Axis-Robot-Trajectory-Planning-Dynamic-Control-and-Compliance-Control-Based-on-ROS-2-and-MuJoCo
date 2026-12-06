@@ -1,0 +1,2 @@
+curve,solver,phase,run,setup_ms,core_ms,sampling_ms,total_ms,ok,warnings,duration_sec,samples,nodes,detail
+"trefoil",project,measured,0,0.00062,29.865352999999999,1.169591,31.035564000000001,1,0,7.5819999999999999,7583,190,""

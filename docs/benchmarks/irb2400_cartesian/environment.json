@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "cpu": "Intel Core i5-14600KF",
+  "operating_system": "Ubuntu 20.04 WSL2",
+  "logical_cpu_affinity": 2,
+  "frequency_locked": false,
+  "compiler": "GCC 9.4.0",
+  "eigen": "3.4.0",
+  "pinocchio": "3.6.0",
+  "toppra_version": "0.6.11",
+  "toppra_commit": "8a2a9252e42089f1082d8d5d69b9852f32d0b338",
+  "formal_warmups": 3,
+  "formal_repetitions": 20,
+  "input_preparation_repetitions": 5,
+  "actual_pipeline_repetitions": 3,
+  "timed_solver_source": "unmodified repository source",
+  "source_sha256": {
+    "src/lite6_studio_planner/src/topp_jerk_solver.cpp": "e5d4344d3c95bbdbc83ffafc7a89aa209aa17a7ebab2c864d279ca4c0d2fc347",
+    "src/lite6_studio_planner/src/curve_geometry.cpp": "be368c8e4d4e8c1bf33ee364211f28a0b87dc4ca820415f0ed444bef3e3a95a7"
+  }
+}

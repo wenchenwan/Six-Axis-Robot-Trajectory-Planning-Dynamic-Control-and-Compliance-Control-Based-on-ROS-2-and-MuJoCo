@@ -1,0 +1,2 @@
+curve,solver,phase,run,setup_ms,core_ms,sampling_ms,total_ms,ok,warnings,duration_sec,samples,nodes,detail
+"conical",project,measured,0,0.00061799999999999995,32.712620999999999,1.159321,33.87256,1,0,8.011000000000001,8012,181,""

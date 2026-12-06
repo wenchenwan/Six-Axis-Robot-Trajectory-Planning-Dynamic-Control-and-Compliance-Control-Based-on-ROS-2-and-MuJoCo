@@ -1,0 +1,2 @@
+curve,solver,phase,run,setup_ms,core_ms,sampling_ms,total_ms,ok,warnings,duration_sec,samples,nodes,detail
+"lissajous",project,measured,0,0.00086799999999999996,32.147452000000001,1.398115,33.546435000000002,1,0,9.4760000000000009,9477,173,""

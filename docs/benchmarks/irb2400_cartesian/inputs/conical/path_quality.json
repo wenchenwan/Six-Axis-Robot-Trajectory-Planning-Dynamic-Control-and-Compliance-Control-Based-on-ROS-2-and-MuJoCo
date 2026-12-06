@@ -1,0 +1,61 @@
+{
+  "id": "conical",
+  "label": "变径爬升螺旋",
+  "input_dir": "inputs/conical",
+  "output_dir": "results/conical",
+  "source_curve": "abb-cart-conical",
+  "seed": 42,
+  "position_translation_m": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "path_preparation_ms": [
+    1503.2520969980396,
+    1479.4810239982326,
+    1582.5242729915772,
+    1524.177935993066,
+    1615.7796359912027
+  ],
+  "preparation_phase_timings": [
+    {
+      "geometry_ms": 0.4239910049363971,
+      "ik_and_derivatives_ms": 1239.889577991562,
+      "spline_validation_ms": 262.9385280015413,
+      "path_preparation_ms": 1503.2520969980396
+    },
+    {
+      "geometry_ms": 0.2271289995405823,
+      "ik_and_derivatives_ms": 1216.3965509971604,
+      "spline_validation_ms": 262.8573440015316,
+      "path_preparation_ms": 1479.4810239982326
+    },
+    {
+      "geometry_ms": 0.22469100076705217,
+      "ik_and_derivatives_ms": 1304.4449129956774,
+      "spline_validation_ms": 277.85466899513267,
+      "path_preparation_ms": 1582.5242729915772
+    },
+    {
+      "geometry_ms": 0.23892399622127414,
+      "ik_and_derivatives_ms": 1255.392427003244,
+      "spline_validation_ms": 268.54658499360085,
+      "path_preparation_ms": 1524.177935993066
+    },
+    {
+      "geometry_ms": 0.2295520098414272,
+      "ik_and_derivatives_ms": 1338.0478619947098,
+      "spline_validation_ms": 277.5022219866514,
+      "path_preparation_ms": 1615.7796359912027
+    }
+  ],
+  "max_fk_position_error_m": 5.84930087717813e-15,
+  "max_fk_rotation_error_rad": 8.220173483499368e-16,
+  "max_joint_node_step_rad": 0.00952101752700274,
+  "min_joint_position_margin_rad": 0.5560933733714114,
+  "min_unscaled_jacobian_singular_value": 0.1406540678057798,
+  "ik_function_evaluations": 1807,
+  "nodes": 601,
+  "path_length_m": 1.7195444891448601
+}

@@ -1,0 +1,102 @@
+{
+  "model_id": "abb_irb2400_12_155",
+  "model_name": "ABB IRB 2400-12/1.55",
+  "variant_notice": "This is the explicit ROS-Industrial 12/1.55 model, not a 10 kg or 16 kg variant.",
+  "repository": "https://github.com/ros-industrial/abb",
+  "commit": "45f4769d826cf3ac62a65495f2db67b78b0c81df",
+  "license": "Apache-2.0",
+  "sources": [
+    {
+      "path": "irb2400_12_155_macro.xacro",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb2400_support/urdf/irb2400_12_155_macro.xacro",
+      "sha256": "96bfdf242e908fdaafa1aa9f8139eac4645823d2b92987825e5b49f1a943da6f"
+    },
+    {
+      "path": "irb2400_12_155.xacro",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb2400_support/urdf/irb2400_12_155.xacro",
+      "sha256": "d7d810d43597c083b3a813d0d1b9351ac6a2561f9d3d51a2dcecb19c9ba8389f"
+    },
+    {
+      "path": "package.xml",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb2400_support/package.xml",
+      "sha256": "8e3947cab28e351e852b1ed9544ada4a7ab1ef1353709952b6c23c1995428ac7"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/ros-industrial/abb/45f4769d826cf3ac62a65495f2db67b78b0c81df/abb_irb2400_support/LICENSE",
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    }
+  ],
+  "generated_urdf": "irb2400_12_155_kinematic.urdf",
+  "scope": "Six-axis kinematics for tool0 only; no dynamics, collision geometry or hardware certification.",
+  "modifications": [
+    "Expanded the prefix-empty Xacro macro without ROS/xacro runtime.",
+    "Removed visual and collision geometry (no mesh download needed).",
+    "Removed auxiliary joint_3 mimic lever branches to retain six independent arm DOFs; the base_link-to-tool0 chain is unchanged."
+  ],
+  "base_frame": "base_link",
+  "tcp_frame": "tool0",
+  "arm_joint_order": [
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "joint_6"
+  ],
+  "joint_limits_from_upstream": [
+    {
+      "name": "joint_1",
+      "lower": -3.1416,
+      "upper": 3.1416,
+      "velocity": 2.618,
+      "effort": 0.0
+    },
+    {
+      "name": "joint_2",
+      "lower": -1.7453,
+      "upper": 1.9199,
+      "velocity": 2.618,
+      "effort": 0.0
+    },
+    {
+      "name": "joint_3",
+      "lower": -1.0472,
+      "upper": 1.1345,
+      "velocity": 2.618,
+      "effort": 0.0
+    },
+    {
+      "name": "joint_4",
+      "lower": -3.49,
+      "upper": 3.49,
+      "velocity": 6.2832,
+      "effort": 0.0
+    },
+    {
+      "name": "joint_5",
+      "lower": -2.0944,
+      "upper": 2.0944,
+      "velocity": 6.2832,
+      "effort": 0.0
+    },
+    {
+      "name": "joint_6",
+      "lower": -6.9813,
+      "upper": 6.9813,
+      "velocity": 7.854,
+      "effort": 0.0
+    }
+  ],
+  "acceleration_limits": null,
+  "jerk_limits": null,
+  "torque_limits": null,
+  "upstream_effort_note": "All six effort entries are zero placeholders; no actuator torque limit is inferred.",
+  "tcp_speed_limits": null,
+  "tcp_acceleration_limits": null,
+  "local_resources_checked": {
+    "RobotModel": "Only UR10e CAD resources were found.",
+    "ABB_Studio/Solution1": "MOC.cfg selects ROB1_120_0.58_3.",
+    "ABB_Studio/Solution2": "MOC.cfg selects ROB1_1600_1.2_6."
+  }
+}

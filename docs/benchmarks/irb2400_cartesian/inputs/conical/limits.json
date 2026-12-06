@@ -1,0 +1,61 @@
+{
+  "joint": {
+    "min_position": [
+      -3.1416,
+      -1.7453,
+      -1.0472,
+      -3.49,
+      -2.0944,
+      -6.9813
+    ],
+    "max_position": [
+      3.1416,
+      1.9199,
+      1.1345,
+      3.49,
+      2.0944,
+      6.9813
+    ],
+    "max_velocity": [
+      0.9162999999999999,
+      0.9162999999999999,
+      0.9162999999999999,
+      2.1991199999999997,
+      2.1991199999999997,
+      2.7489
+    ],
+    "max_acceleration": [
+      0.9,
+      0.9,
+      1.1,
+      1.8,
+      1.8,
+      2.2
+    ],
+    "max_jerk": [
+      5,
+      5,
+      7,
+      10,
+      10,
+      13
+    ]
+  },
+  "cartesian": {
+    "max_trans_vel": 0.25,
+    "max_trans_acc": 0.8,
+    "max_rot_vel": 2.5,
+    "max_rot_acc": 5,
+    "jerk_reference": 5
+  },
+  "scales": {
+    "velocity": 1,
+    "acceleration": 1,
+    "jerk": 1
+  },
+  "provenance": {
+    "velocity": "0.35 times IRB2400 URDF velocity limits",
+    "acceleration_jerk": "Existing ABB IRB1600_8_145 simulation engineering profile, reused explicitly; not IRB2400 manufacturer ratings",
+    "cartesian": "Common task limits chosen for this experiment; TCP jerk reference is diagnostic only"
+  }
+}

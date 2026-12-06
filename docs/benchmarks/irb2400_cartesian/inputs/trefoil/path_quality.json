@@ -1,0 +1,61 @@
+{
+  "id": "trefoil",
+  "label": "空间三叶结",
+  "input_dir": "inputs/trefoil",
+  "output_dir": "results/trefoil",
+  "source_curve": "abb-cart-trefoil",
+  "seed": 42,
+  "position_translation_m": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "path_preparation_ms": [
+    1471.50296298787,
+    1476.5049169945996,
+    1472.9082290141378,
+    1466.340590006439,
+    1488.160830020206
+  ],
+  "preparation_phase_timings": [
+    {
+      "geometry_ms": 1.1281610059086233,
+      "ik_and_derivatives_ms": 1208.719731977908,
+      "spline_validation_ms": 261.6550700040534,
+      "path_preparation_ms": 1471.50296298787
+    },
+    {
+      "geometry_ms": 0.3160889900755137,
+      "ik_and_derivatives_ms": 1222.0402450184338,
+      "spline_validation_ms": 254.14858298609033,
+      "path_preparation_ms": 1476.5049169945996
+    },
+    {
+      "geometry_ms": 0.4110000154469162,
+      "ik_and_derivatives_ms": 1204.914469999494,
+      "spline_validation_ms": 267.5827589991968,
+      "path_preparation_ms": 1472.9082290141378
+    },
+    {
+      "geometry_ms": 0.31857899739407003,
+      "ik_and_derivatives_ms": 1206.0258119890932,
+      "spline_validation_ms": 259.99619901995175,
+      "path_preparation_ms": 1466.340590006439
+    },
+    {
+      "geometry_ms": 0.38477100315503776,
+      "ik_and_derivatives_ms": 1223.3040840073954,
+      "spline_validation_ms": 264.4719750096556,
+      "path_preparation_ms": 1488.160830020206
+    }
+  ],
+  "max_fk_position_error_m": 5.600157047348465e-15,
+  "max_fk_rotation_error_rad": 5.874103370083844e-14,
+  "max_joint_node_step_rad": 0.012871407761044285,
+  "min_joint_position_margin_rad": 0.49530914383565705,
+  "min_unscaled_jacobian_singular_value": 0.10541001978220028,
+  "ik_function_evaluations": 1808,
+  "nodes": 601,
+  "path_length_m": 1.7284074627878352
+}

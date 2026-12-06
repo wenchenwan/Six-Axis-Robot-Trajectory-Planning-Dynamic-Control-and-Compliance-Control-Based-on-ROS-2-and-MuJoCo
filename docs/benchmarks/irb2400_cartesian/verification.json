@@ -1,0 +1,53 @@
+{
+  "archive_count": 15,
+  "formal_successes": 120,
+  "capture_matches": 3,
+  "pipeline_successes": 18,
+  "cases": [
+    {
+      "curve": "trefoil",
+      "solver": "project",
+      "samples": 7583,
+      "core_median_ms": 29.5487635
+    },
+    {
+      "curve": "trefoil",
+      "solver": "toppra",
+      "samples": 7354,
+      "core_median_ms": 4.1093575
+    },
+    {
+      "curve": "conical",
+      "solver": "project",
+      "samples": 8012,
+      "core_median_ms": 37.7482785
+    },
+    {
+      "curve": "conical",
+      "solver": "toppra",
+      "samples": 7806,
+      "core_median_ms": 4.020322
+    },
+    {
+      "curve": "lissajous",
+      "solver": "project",
+      "samples": 9477,
+      "core_median_ms": 30.789411
+    },
+    {
+      "curve": "lissajous",
+      "solver": "toppra",
+      "samples": 9187,
+      "core_median_ms": 4.9063635
+    }
+  ],
+  "status": "passed",
+  "native_audits_checked": 6,
+  "native_residual_peak": {
+    "position_m": 6.055481112985173e-15,
+    "linear_velocity_m_s": 2.926945949350219e-13,
+    "linear_acceleration_m_s2": 6.524837326794807e-11,
+    "orientation_rad": 6.10752064146679e-14
+  },
+  "independent_difference_and_jump_checks": 6
+}

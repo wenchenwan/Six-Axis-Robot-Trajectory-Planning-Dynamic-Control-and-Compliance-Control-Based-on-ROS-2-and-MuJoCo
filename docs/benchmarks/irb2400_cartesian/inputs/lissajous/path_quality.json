@@ -1,0 +1,61 @@
+{
+  "id": "lissajous",
+  "label": "三维李萨如",
+  "input_dir": "inputs/lissajous",
+  "output_dir": "results/lissajous",
+  "source_curve": "abb-cart-lissajous",
+  "seed": 42,
+  "position_translation_m": [
+    0,
+    0,
+    0
+  ],
+  "scale": 1,
+  "path_preparation_ms": [
+    1575.9406830184162,
+    1557.8531300125178,
+    1499.698316998547,
+    1482.316071022069,
+    1487.7656899916474
+  ],
+  "preparation_phase_timings": [
+    {
+      "geometry_ms": 0.27577500441111624,
+      "ik_and_derivatives_ms": 1285.65260101459,
+      "spline_validation_ms": 290.01230699941516,
+      "path_preparation_ms": 1575.9406830184162
+    },
+    {
+      "geometry_ms": 0.2159430005121976,
+      "ik_and_derivatives_ms": 1285.8864490117412,
+      "spline_validation_ms": 271.7507380002644,
+      "path_preparation_ms": 1557.8531300125178
+    },
+    {
+      "geometry_ms": 0.31800600118003786,
+      "ik_and_derivatives_ms": 1234.9907280004118,
+      "spline_validation_ms": 264.38958299695514,
+      "path_preparation_ms": 1499.698316998547
+    },
+    {
+      "geometry_ms": 0.2003020199481398,
+      "ik_and_derivatives_ms": 1219.2497259820811,
+      "spline_validation_ms": 262.8660430200398,
+      "path_preparation_ms": 1482.316071022069
+    },
+    {
+      "geometry_ms": 0.20924699492752552,
+      "ik_and_derivatives_ms": 1221.1880540126003,
+      "spline_validation_ms": 266.3683889841195,
+      "path_preparation_ms": 1487.7656899916474
+    }
+  ],
+  "max_fk_position_error_m": 1.1411052692018427e-15,
+  "max_fk_rotation_error_rad": 6.947908610226972e-16,
+  "max_joint_node_step_rad": 0.008169891414907426,
+  "min_joint_position_margin_rad": 0.6435610901023961,
+  "min_unscaled_jacobian_singular_value": 0.16331117039826654,
+  "ik_function_evaluations": 1807,
+  "nodes": 601,
+  "path_length_m": 1.7677767418286643
+}
